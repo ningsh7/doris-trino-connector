@@ -1,0 +1,11 @@
+custom_env.sh
+trino-doris-connector/dependency-reduced-pom.xml
+trino-doris-connector/output/
+trino-doris-connector/target/
+trino-doris-connector/pom.xml.releaseBackup
+trino-doris-connector/release.properties
+.idea
+*.iml
+*.DS_Store
+dist
+release
